@@ -96,13 +96,13 @@ flowchart LR
 - Mã học viên: 2A202603709
 - Lớp: L3A
 - Bài đã chọn: A · Trợ lý tư vấn buổi tối
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả 5.500đ cho mỗi hội thoại tư vấn mà trợ lý tự xử lý xong, từ ngân sách nhân sự.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí 1.821đ mỗi cuộc xong, biên lãi gộp 66,9%, và vẫn giữ biên 60% chừng nào tỷ lệ tự xong còn từ 57,9%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán trực tiếp cho từng trung tâm, đặt ngay trong Zalo OA và fanpage của họ; họ tin vì trợ lý chỉ trả lời từ tài liệu của trung tâm và có báo cáo tháng bằng số cuộc, lịch học thử; còn thiếu báo cáo eval thật, hạn 22/12/2026.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: bạn Nguyễn Minh Quân
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa xác nhận với bạn Quân
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| 1. Một "hội thoại hoàn thành" được định nghĩa thế nào? Cuộc trả lời một phần rồi chuyển nhân viên, hoặc khách im lặng có tính phí không? Autonomy 70% và containment 57,9% khác nhau thế nào? | Thêm định nghĩa vào mục 2 (tự xong, không chuyển người, khách không hỏi thêm trong 24 giờ; cuộc chuyển người không tính phí); bỏ "70%" khỏi phần autonomy; nói rõ 57,9% là mức tối thiểu còn 70% là eval hiện tại |
+| 2. Logic tài chính có nhất quán không? Vì sao 2.100 × 5.500đ ra 11,55 triệu mà báo cáo ghi 16,95 triệu so với 18 triệu? Tiết kiệm thật nằm ở đâu? | Ghi rõ 16.950.000đ = 11.550.000đ trả nhà cung cấp + 5.400.000đ nhân viên xử lý ca chuyển, tiết kiệm khoảng 1.050.000đ mỗi tháng |
+| 3. Đã đủ tin cậy chưa? AI xử lý thế nào khi thông tin mâu thuẫn hoặc sai, bàn giao cho nhân viên ra sao, dữ liệu khách được bảo vệ thế nào? | Thêm vào mục 4: thiếu hoặc mâu thuẫn thì chuyển nhân viên kèm toàn bộ hội thoại trên cùng Zalo OA hoặc fanpage; dữ liệu chỉ dùng để trả lời và kiểm tra chất lượng, không huấn luyện mô hình |
